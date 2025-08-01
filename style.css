@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+  }
+  
+  body {
+    background: #f9f9f9;
+    padding: 20px;
+  }
+  
+  .container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .header,
+  .footer {
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+  }
+  
+  .header {
+    background: #3cc;
+  }
+  
+  .footer {
+    background: #f90;
+  }
+  
+  .top {
+    display: flex;
+    gap: 10px;
+    height: 500px;;
+  }
+  
+  .hero {
+    background: #3b5cb6;
+    padding: 20px;
+  }
+  
+  .main-content {
+    background: #a87db6;
+    padding: 20px;
+  }
+  
+  .hey {
+    background: #a438b7;
+    padding: 20px;
+  }
+  
+  .extra-content {
+    background: #888;
+    color: white;
+    padding: 20px;
+  }
+  
+  
+  
+  @media (min-width: 1025px) {
+    .top {
+      flex-direction: row;
+    }
+  
+    .hero {
+      flex: 1;
+    }
+  
+    .main-content {
+      flex: 2;
+    }
+  
+    .hey {
+      flex: 3;
+    }
+  
+    
+  }
+  
+  @media (min-width: 600px) and (max-width: 1024px) {
+    .top {
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+  
+    .hero,
+    .main-content,
+    .hey {
+      flex: 1 1 100%;
+    }
+  
+    .main-content,
+    .extra-content,
+    .hey {
+      flex: 2 1 100%;
+    }
+  
+    .top .hero,
+    .top .main-content {
+      flex: 1 1 50%;
+    }
+  
+    .middle .sidebar,
+    .middle .extra-content {
+      flex: 1 1 50%;
+    }
+  
+    .bottom .related-images,
+    .bottom .related-posts {
+      flex: 1 1 50%;
+    }
+  }
+  
+  /* Small Screens (<600px): Stack Everything */
+  @media (max-width: 599px) {
+    .top {
+      flex-direction: column;
+    }
+  
+    .hero,
+    .main-content,
+    .hey {
+      flex: 1 1 100%;
+    }
+  }
